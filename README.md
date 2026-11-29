@@ -7,7 +7,7 @@ exact optimisation formulation of the project statement, the three required sens
 studies, the two required baselines, and — the main addition — a **walk-forward backtest on
 2,500 real trades**.
 
-Author: Parham Moshashaei (402111389)
+Author: Parham Moshashaei
 
 ---
 
@@ -356,7 +356,7 @@ book is venue-specific and is not what we need it for.
 
 ## 6. Review: issues found in the earlier notebooks and fixed here
 
-| # | Issue in `Project_402111389.ipynb` / `Project_script.ipynb` | Fix |
+| # | Issue in `Project_.ipynb` / `Project_script.ipynb` | Fix |
 |---|---|---|
 | 1 | "REAL UNISWAP DATA", "historical slippage from ~10,000 ETH/USDC trades", "MEV vulnerability from Flashbots" are hardcoded numbers or `np.random.uniform` draws | Real downloads only (Binance aggTrades + DefiLlama TVL). Provenance table (§2); synthetic quantities removed or explicitly labelled |
 | 2 | Objective `lambda CVaR + (1-lambda) E[.] + gamma g@z` ≠ statement `E[.] + lambda CVaR + eta sum z`; `g_m z_m` missing from `C_k` | Exact statement implemented (§1.3) |
